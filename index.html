@@ -1,0 +1,633 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta
+    name="description"
+    content="PulseCampus is a student engagement hub helping learners, educators, and campus organizations build active classrooms, peer circles, and thriving communities."
+  />
+  <title>PulseCampus — Student Engagement Hub</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header" id="top">
+    <div class="container nav-container">
+      <a class="brand" href="#top" aria-label="PulseCampus home">
+        <span class="brand-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M22 10v6M2 10l10-5 10 5-10 5z" />
+            <path d="M6 12v5c3 3 9 3 12 0v-5" />
+          </svg>
+        </span>
+        <span class="brand-text">PulseCampus</span>
+      </a>
+
+      <button
+        class="nav-toggle"
+        type="button"
+        aria-expanded="false"
+        aria-controls="primary-nav"
+        aria-label="Toggle navigation menu"
+      >
+        <span class="nav-toggle-bar"></span>
+        <span class="nav-toggle-bar"></span>
+        <span class="nav-toggle-bar"></span>
+      </button>
+
+      <nav class="primary-nav" id="primary-nav" aria-label="Primary navigation">
+        <ul class="nav-list">
+          <li><a href="#pillars">Pillars</a></li>
+          <li><a href="#strategies">Strategies</a></li>
+          <li><a href="#pulse">Engagement Pulse</a></li>
+          <li><a href="#events">Events</a></li>
+          <li><a href="#join" class="nav-cta">Get Involved</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <span class="eyebrow">Student Engagement Initiative</span>
+          <h1>Turn passive attendance into active belonging.</h1>
+          <p class="hero-subtitle">
+            Empowering students, faculty, and campus leaders with collaborative study circles,
+            interactive workshops, peer mentoring, and real-time voice channels.
+          </p>
+          <div class="hero-actions">
+            <a href="#events" class="btn btn-primary">Explore Upcoming Events</a>
+            <a href="#pulse" class="btn btn-secondary">Take the Pulse Poll</a>
+          </div>
+          <ul class="hero-highlights" aria-label="Key benefits">
+            <li>Peer-led study groups</li>
+            <li>Interactive classroom check-ins</li>
+            <li>Inclusive campus clubs</li>
+          </ul>
+        </div>
+
+        <aside class="hero-card" aria-label="Weekly student engagement snapshot">
+          <div class="hero-card-header">
+            <span class="status-dot" aria-hidden="true"></span>
+            <span>This Week on Campus</span>
+          </div>
+          <h2 class="hero-card-title">Engagement Snapshot</h2>
+          <div class="snapshot-list">
+            <div class="snapshot-item">
+              <div class="snapshot-label">
+                <span>Peer Study Circles</span>
+                <strong>84% active</strong>
+              </div>
+              <div class="progress-track" aria-hidden="true">
+                <div class="progress-fill" style="width: 84%"></div>
+              </div>
+            </div>
+            <div class="snapshot-item">
+              <div class="snapshot-label">
+                <span>Workshop Participation</span>
+                <strong>76% joined</strong>
+              </div>
+              <div class="progress-track" aria-hidden="true">
+                <div class="progress-fill accent" style="width: 76%"></div>
+              </div>
+            </div>
+            <div class="snapshot-item">
+              <div class="snapshot-label">
+                <span>Mentor Check-ins</span>
+                <strong>91% rated helpful</strong>
+              </div>
+              <div class="progress-track" aria-hidden="true">
+                <div class="progress-fill" style="width: 91%"></div>
+              </div>
+            </div>
+          </div>
+          <p class="hero-card-note">
+            "Small, consistent moments of connection keep students motivated all semester."
+          </p>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Impact Metrics -->
+    <section class="metrics" aria-label="Engagement impact statistics">
+      <div class="container metrics-grid">
+        <article class="metric-card">
+          <p class="metric-number" data-target="2400" data-suffix="+">0</p>
+          <p class="metric-label">Active Students Connected</p>
+        </article>
+        <article class="metric-card">
+          <p class="metric-number" data-target="65" data-suffix="">0</p>
+          <p class="metric-label">Student-Led Clubs &amp; Circles</p>
+        </article>
+        <article class="metric-card">
+          <p class="metric-number" data-target="92" data-suffix="%">0</p>
+          <p class="metric-label">Stronger Sense of Belonging</p>
+        </article>
+        <article class="metric-card">
+          <p class="metric-number" data-target="180" data-suffix="+">0</p>
+          <p class="metric-label">Monthly Interactive Sessions</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- Core Pillars -->
+    <section class="section" id="pillars">
+      <div class="container">
+        <div class="section-heading">
+          <span class="eyebrow">Four Core Pillars</span>
+          <h2>How we build meaningful student engagement</h2>
+          <p>
+            Engagement thrives when academic curiosity, social connection, and student agency
+            work together inside and outside the classroom.
+          </p>
+        </div>
+
+        <div class="pillars-grid">
+          <article class="card pillar-card">
+            <div class="card-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2" />
+                <circle cx="9" cy="7" r="4" />
+                <path d="M23 21v-2a4 4 0 0 0-3-3.87" />
+                <path d="M16 3.13a4 4 0 0 1 0 7.75" />
+              </svg>
+            </div>
+            <h3>Peer Study Circles</h3>
+            <p>
+              Small weekly learning pods matched by course and schedule so no student studies in isolation.
+            </p>
+          </article>
+
+          <article class="card pillar-card">
+            <div class="card-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2" />
+              </svg>
+            </div>
+            <h3>Active Classrooms</h3>
+            <p>
+              Live Q&amp;A prompts, micro-reflections, and collaborative sprints that turn lectures into dialogues.
+            </p>
+          </article>
+
+          <article class="card pillar-card">
+            <div class="card-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 20h9" />
+                <path d="M16.5 3.5a2.12 2.12 0 0 1 3 3L7 19l-4 1 1-4Z" />
+              </svg>
+            </div>
+            <h3>Mentorship &amp; Advising</h3>
+            <p>
+              Near-peer mentors and faculty office hours designed around approachable, goal-driven conversations.
+            </p>
+          </article>
+
+          <article class="card pillar-card">
+            <div class="card-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z" />
+              </svg>
+            </div>
+            <h3>Student Voice Loops</h3>
+            <p>
+              Fast, transparent feedback channels that let learners shape campus events, tools, and support programs.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Role-Based Strategies (Interactive Tabs) -->
+    <section class="section section-alt" id="strategies">
+      <div class="container">
+        <div class="section-heading">
+          <span class="eyebrow">Tailored Playbooks</span>
+          <h2>Engagement strategies for every role</h2>
+          <p>Select your perspective to explore practical steps you can start this week.</p>
+        </div>
+
+        <div class="tabs-wrapper">
+          <div class="tablist" role="tablist" aria-label="Engagement strategies by role">
+            <button
+              class="tab-btn active"
+              type="button"
+              role="tab"
+              aria-selected="true"
+              aria-controls="panel-students"
+              id="tab-students"
+              data-tab="students"
+            >
+              For Students
+            </button>
+            <button
+              class="tab-btn"
+              type="button"
+              role="tab"
+              aria-selected="false"
+              aria-controls="panel-educators"
+              id="tab-educators"
+              data-tab="educators"
+            >
+              For Educators
+            </button>
+            <button
+              class="tab-btn"
+              type="button"
+              role="tab"
+              aria-selected="false"
+              aria-controls="panel-clubs"
+              id="tab-clubs"
+              data-tab="clubs"
+            >
+              For Club Leaders
+            </button>
+          </div>
+
+          <div
+            class="tab-panel active"
+            role="tabpanel"
+            id="panel-students"
+            aria-labelledby="tab-students"
+          >
+            <div class="strategy-grid">
+              <div class="strategy-copy">
+                <h3>Build momentum with micro-habits</h3>
+                <p>
+                  Staying engaged doesn't require joining ten clubs at once. Start with one anchor
+                  community and one active habit per week.
+                </p>
+                <ul class="check-list">
+                  <li>Join a 45-minute weekly peer study jam for your toughest course.</li>
+                  <li>Bring one question to office hours or discussion boards every Friday.</li>
+                  <li>Track personal milestones across academics, skills, and campus life.</li>
+                </ul>
+              </div>
+              <div class="strategy-highlight">
+                <span class="badge">Quick Win</span>
+                <h4>The 2-Person Rule</h4>
+                <p>
+                  Students who know at least two classmates by name in each course report
+                  significantly higher confidence and completion rates.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div
+            class="tab-panel"
+            role="tabpanel"
+            id="panel-educators"
+            aria-labelledby="tab-educators"
+            hidden
+          >
+            <div class="strategy-grid">
+              <div class="strategy-copy">
+                <h3>Invite participation without pressure</h3>
+                <p>
+                  Replace cold-calling with low-stakes prompts that give quiet and outspoken
+                  students equal ways to contribute.
+                </p>
+                <ul class="check-list">
+                  <li>Open class with a 2-minute pulse check or think-pair-share prompt.</li>
+                  <li>Use mid-semester micro-surveys to adapt pacing while it still matters.</li>
+                  <li>Spotlight peer examples and collaborative problem solving.</li>
+                </ul>
+              </div>
+              <div class="strategy-highlight">
+                <span class="badge">Quick Win</span>
+                <h4>Exit Ticket Reflections</h4>
+                <p>
+                  Ask one question at the end of class: "What clicked today, and what still feels
+                  unclear?" Review top themes in 5 minutes.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div
+            class="tab-panel"
+            role="tabpanel"
+            id="panel-clubs"
+            aria-labelledby="tab-clubs"
+            hidden
+          >
+            <div class="strategy-grid">
+              <div class="strategy-copy">
+                <h3>Turn first-time guests into regulars</h3>
+                <p>
+                  The first 10 minutes of a campus event determine whether a new student feels
+                  welcomed or invisible.
+                </p>
+                <ul class="check-list">
+                  <li>Assign two greeters to welcome newcomers and make quick introductions.</li>
+                  <li>Mix hands-on mini-projects with casual social time.</li>
+                  <li>Follow up within 24 hours with next steps and small starter roles.</li>
+                </ul>
+              </div>
+              <div class="strategy-highlight">
+                <span class="badge">Quick Win</span>
+                <h4>Micro-Volunteering</h4>
+                <p>
+                  Offer 30-minute roles (poster design, snack host, playlist curator) before asking
+                  members for semester-long board commitments.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive Engagement Pulse Poll -->
+    <section class="section" id="pulse">
+      <div class="container pulse-layout">
+        <div class="pulse-intro">
+          <span class="eyebrow">Community Pulse</span>
+          <h2>What sparks your engagement most?</h2>
+          <p>
+            Cast a quick vote to see how other learners prioritize campus connection. Your choice
+            is saved locally in your browser so you can compare results anytime.
+          </p>
+          <p class="poll-total" id="poll-total">Total votes recorded: 120</p>
+          <button type="button" class="btn-link" id="reset-poll-btn" hidden>
+            Change my vote
+          </button>
+        </div>
+
+        <div class="card poll-card" aria-live="polite">
+          <form id="engagement-poll" class="poll-form">
+            <fieldset class="poll-fieldset">
+              <legend class="sr-only">Choose what motivates your engagement most</legend>
+
+              <label class="poll-option" data-option="projects">
+                <input type="radio" name="engagementDriver" value="projects" />
+                <span class="poll-option-content">
+                  <span class="poll-option-title">Hands-on projects &amp; workshops</span>
+                  <span class="poll-option-pct" data-pct-for="projects">35%</span>
+                </span>
+                <span class="poll-bar" aria-hidden="true">
+                  <span class="poll-bar-fill" data-bar-for="projects" style="width: 35%"></span>
+                </span>
+              </label>
+
+              <label class="poll-option" data-option="peers">
+                <input type="radio" name="engagementDriver" value="peers" />
+                <span class="poll-option-content">
+                  <span class="poll-option-title">Peer study circles &amp; teamwork</span>
+                  <span class="poll-option-pct" data-pct-for="peers">28%</span>
+                </span>
+                <span class="poll-bar" aria-hidden="true">
+                  <span class="poll-bar-fill" data-bar-for="peers" style="width: 28%"></span>
+                </span>
+              </label>
+
+              <label class="poll-option" data-option="mentors">
+                <input type="radio" name="engagementDriver" value="mentors" />
+                <span class="poll-option-content">
+                  <span class="poll-option-title">1-on-1 mentorship &amp; feedback</span>
+                  <span class="poll-option-pct" data-pct-for="mentors">22%</span>
+                </span>
+                <span class="poll-bar" aria-hidden="true">
+                  <span class="poll-bar-fill" data-bar-for="mentors" style="width: 22%"></span>
+                </span>
+              </label>
+
+              <label class="poll-option" data-option="events">
+                <input type="radio" name="engagementDriver" value="events" />
+                <span class="poll-option-content">
+                  <span class="poll-option-title">Campus clubs &amp; social mixers</span>
+                  <span class="poll-option-pct" data-pct-for="events">15%</span>
+                </span>
+                <span class="poll-bar" aria-hidden="true">
+                  <span class="poll-bar-fill" data-bar-for="events" style="width: 15%"></span>
+                </span>
+              </label>
+            </fieldset>
+
+            <div class="poll-actions">
+              <button type="submit" class="btn btn-primary" id="poll-submit-btn">
+                Submit Vote
+              </button>
+              <p class="poll-feedback" id="poll-feedback" role="status"></p>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- Upcoming Events with Category Filter & RSVP -->
+    <section class="section section-alt" id="events">
+      <div class="container">
+        <div class="events-header">
+          <div>
+            <span class="eyebrow">Calendar</span>
+            <h2>Upcoming engagement sessions</h2>
+          </div>
+          <div class="filter-group" role="group" aria-label="Filter events by category">
+            <button type="button" class="filter-btn active" data-filter="all">All</button>
+            <button type="button" class="filter-btn" data-filter="workshop">Workshops</button>
+            <button type="button" class="filter-btn" data-filter="study">Study Jams</button>
+            <button type="button" class="filter-btn" data-filter="community">Community</button>
+          </div>
+        </div>
+
+        <div class="events-grid" id="events-grid">
+          <article class="card event-card" data-category="study">
+            <div class="event-meta">
+              <span class="event-tag">Study Jam</span>
+              <span class="event-date">Tue, 4:00 PM</span>
+            </div>
+            <h3>STEM Peer Problem-Solving Circle</h3>
+            <p>
+              Bring homework challenges, swap study techniques, and team up with upper-year peer mentors.
+            </p>
+            <div class="event-footer">
+              <span class="event-location">Commons Room 204</span>
+              <button type="button" class="btn btn-outline rsvp-btn" data-event-id="stem-circle" aria-pressed="false">
+                RSVP
+              </button>
+            </div>
+          </article>
+
+          <article class="card event-card" data-category="workshop">
+            <div class="event-meta">
+              <span class="event-tag">Workshop</span>
+              <span class="event-date">Thu, 2:30 PM</span>
+            </div>
+            <h3>Active Note-Taking &amp; Recall Lab</h3>
+            <p>
+              Practice visual mapping and spaced retrieval strategies you can apply immediately to midterms.
+            </p>
+            <div class="event-footer">
+              <span class="event-location">Library Studio B</span>
+              <button type="button" class="btn btn-outline rsvp-btn" data-event-id="recall-lab" aria-pressed="false">
+                RSVP
+              </button>
+            </div>
+          </article>
+
+          <article class="card event-card" data-category="community">
+            <div class="event-meta">
+              <span class="event-tag">Community</span>
+              <span class="event-date">Fri, 5:30 PM</span>
+            </div>
+            <h3>First-Year &amp; Transfer Coffee Mixer</h3>
+            <p>
+              Meet fellow students, discover campus clubs, and connect with peer ambassadors over warm drinks.
+            </p>
+            <div class="event-footer">
+              <span class="event-location">Student Union Atrium</span>
+              <button type="button" class="btn btn-outline rsvp-btn" data-event-id="coffee-mixer" aria-pressed="false">
+                RSVP
+              </button>
+            </div>
+          </article>
+
+          <article class="card event-card" data-category="workshop">
+            <div class="event-meta">
+              <span class="event-tag">Workshop</span>
+              <span class="event-date">Mon, 1:00 PM</span>
+            </div>
+            <h3>Facilitating Inclusive Group Projects</h3>
+            <p>
+              Learn practical frameworks for clear roles, fair timelines, and productive team check-ins.
+            </p>
+            <div class="event-footer">
+              <span class="event-location">Innovation Hub 102</span>
+              <button type="button" class="btn btn-outline rsvp-btn" data-event-id="group-projects" aria-pressed="false">
+                RSVP
+              </button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Student Voices -->
+    <section class="section" aria-label="Student testimonials">
+      <div class="container">
+        <div class="section-heading">
+          <span class="eyebrow">Student Voices</span>
+          <h2>Real impact across campus</h2>
+        </div>
+
+        <div class="testimonials-grid">
+          <blockquote class="card quote-card">
+            <p>
+              "Joining a Tuesday study circle turned my hardest required course into the highlight
+              of my week. Having peers cheering you on changes everything."
+            </p>
+            <footer>
+              <strong>Maya Lin</strong>
+              <span>Computer Science, Class of '27</span>
+            </footer>
+          </blockquote>
+
+          <blockquote class="card quote-card">
+            <p>
+              "Two-minute classroom check-ins helped me hear from students who rarely spoke up
+              before. Discussions feel noticeably warmer and more collaborative."
+            </p>
+            <footer>
+              <strong>Dr. David Okafor</strong>
+              <span>Faculty Fellow, Sociology</span>
+            </footer>
+          </blockquote>
+
+          <blockquote class="card quote-card">
+            <p>
+              "Offering 30-minute starter roles doubled our club's returning attendees. Newcomers
+              felt useful and included from day one."
+            </p>
+            <footer>
+              <strong>Elena Morales</strong>
+              <span>Campus Design Club Lead</span>
+            </footer>
+          </blockquote>
+        </div>
+      </div>
+    </section>
+
+    <!-- Join / Get Involved Form -->
+    <section class="section join-section" id="join">
+      <div class="container join-grid">
+        <div class="join-copy">
+          <span class="eyebrow">Get Involved</span>
+          <h2>Ready to spark engagement on your campus?</h2>
+          <p>
+            Sign up for weekly study circle openings, facilitator toolkits, and upcoming campus
+            community events.
+          </p>
+        </div>
+
+        <form class="card join-form" id="join-form" novalidate>
+          <div class="form-row">
+            <label for="full-name">Full Name</label>
+            <input
+              type="text"
+              id="full-name"
+              name="fullName"
+              placeholder="Alex Rivera"
+              autocomplete="name"
+              required
+            />
+            <span class="field-error" id="name-error" aria-live="polite"></span>
+          </div>
+
+          <div class="form-row">
+            <label for="email-address">Campus Email</label>
+            <input
+              type="email"
+              id="email-address"
+              name="email"
+              placeholder="alex.rivera@university.edu"
+              autocomplete="email"
+              required
+            />
+            <span class="field-error" id="email-error" aria-live="polite"></span>
+          </div>
+
+          <div class="form-row">
+            <label for="role-select">I am joining as a</label>
+            <select id="role-select" name="role">
+              <option value="student">Student</option>
+              <option value="educator">Educator / Advisor</option>
+              <option value="club-leader">Club or Organization Leader</option>
+            </select>
+          </div>
+
+          <button type="submit" class="btn btn-primary btn-full">Join the Engagement Hub</button>
+          <div class="form-success" id="form-success" role="status" hidden></div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-content">
+      <div class="footer-brand">
+        <a class="brand" href="#top">
+          <span class="brand-text">PulseCampus</span>
+        </a>
+        <p>Built for curious, connected learning communities.</p>
+      </div>
+      <nav class="footer-links" aria-label="Footer navigation">
+        <a href="#pillars">Pillars</a>
+        <a href="#strategies">Strategies</a>
+        <a href="#pulse">Pulse Poll</a>
+        <a href="#events">Events</a>
+        <a href="#join">Get Involved</a>
+      </nav>
+      <p class="footer-copy">&copy; <span id="current-year">2026</span> PulseCampus Initiative.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
